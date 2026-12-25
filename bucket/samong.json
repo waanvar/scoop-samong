@@ -1,13 +1,13 @@
 {
-    "version": "0.7.0",
+    "version": "0.8.0",
     "description": "Local-first, Obsidian-compatible knowledge base. Full-text search that handles languages written without spaces between words, a wikilink graph, and an MCP server for AI agents. Nothing leaves the machine.",
     "homepage": "https://samong.dev",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/waanvar/samong/releases/download/v0.7.0/samong-v0.7.0-x86_64-windows.zip",
-            "hash": "1fcf31edf05bfb232d6c57daf2f581564c817f15676eba0c2c32a524fbcad802",
-            "extract_dir": "samong-v0.7.0-x86_64-windows"
+            "url": "https://github.com/waanvar/samong/releases/download/v0.8.0/samong-v0.8.0-x86_64-windows.zip",
+            "hash": "be370063a7b8a9aeb7541cb81d983477c3fffcdd840384d813360f577bed8278",
+            "extract_dir": "samong-v0.8.0-x86_64-windows"
         }
     },
     "bin": [
